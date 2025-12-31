@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ren:*)",
+      "Bash(ls:*)",
+      "Bash(start \"\" \"obsidian://open?vault=My%20Vault\")",
+      "WebSearch",
+      "WebFetch(domain:x.com)",
+      "Bash(del \"C:\\\\Users\\\\klein\\\\onedrive\\\\pictures\\\\documents\\\\My Vault\\\\CLAUDE.md\")",
+      "Bash(del \"C:\\\\Users\\\\klein\\\\onedrive\\\\pictures\\\\documents\\\\My Vault\\\\Meta\\\\CLAUDE.md\")",
+      "WebFetch(domain:www.trendforce.com)",
+      "WebFetch(domain:www.thelec.kr)",
+      "Bash(grep -l \"^#actor\" \"C:\\\\Users\\\\klein\\\\onedrive\\\\pictures\\\\documents\\\\My Vault\\\\Actors\"\"*.md 2>/dev/null | wc -l && ls \"C:UserskleinonedrivepicturesdocumentsMy VaultActors\"\"*.md)",
+      "Bash(del \"C:\\\\Users\\\\klein\\\\onedrive\\\\pictures\\\\documents\\\\My Vault\\\\Concepts\\\\Power constraints for AI.md\")",
+      "Bash(git -C \"C:\\\\Users\\\\klein\\\\onedrive\\\\pictures\\\\documents\\\\My Vault\" status)",
+      "Bash(git -C \"C:\\\\Users\\\\klein\\\\onedrive\\\\pictures\\\\documents\\\\Portuguese Tutoring\" status)",
+      "Bash(git -C:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
